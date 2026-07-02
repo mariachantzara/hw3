@@ -1,0 +1,16 @@
+E-commerce Key Concepts
+
+Customer Retention:
+Keeping existing customers through loyalty programs and personalized offers.
+
+Conversion Rate:
+Percentage of visitors who complete a desired action such as making a purchase.
+
+Bounce Rate:
+Percentage of users who leave the website without interacting.
+
+Customer Experience:
+Overall perception customers have when interacting with an online store.
+
+Recommender Systems:
+Algorithms that suggest products based on user preferences and behavior.
